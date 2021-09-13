@@ -96,7 +96,7 @@
 
     let profiles = getProfiles();
 
-    if(!profiles)
+    if(!profiles || Object.keys(profiles).length === 0)
         profiles = {'default': []};
 
     populateProfiles();
