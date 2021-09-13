@@ -9,6 +9,18 @@
         }
     }
 
+    function populateChecklists() {
+        let currentProfile = document.getElementById('profiles').value;
+        let checklist = profiles[currentProfile];
+        let checkboxes = document.querySelectorAll('input[type=checkbox]');
+        for(let i of checkboxes) {
+            if(checklist.includes(i.getAttribute('id')))
+                i.setAttribute('checked', 'checked');
+            else
+                i.removeAttribute('checked');
+        }
+    }
+
     function removeOptions(select) {
         while(select.firstChild) {
             select.removeChild(select.firstChild);
@@ -26,6 +38,24 @@
 
     function watchClicks() {
         profileAdd.addEventListener('click', addProfile);
+        let checkboxes = document.querySelectorAll('input[type=checkbox]');
+        for(let i of checkboxes) {
+            i.addEventListener('change', saveCheckbox);
+        }
+        document.getElementById('profiles')
+            .addEventListener('change', populateChecklists);
+    }
+
+    function saveCheckbox() {
+        let checkboxes = document.querySelectorAll('input[type=checkbox]');
+        let currentProfile = document.getElementById('profiles').value;
+        let tasksCompleted = [];
+        for(let i of checkboxes) {
+            if(i.checked)
+                tasksCompleted.push(i.getAttribute('id'));
+        }
+        profiles[currentProfile] = tasksCompleted;
+        setProfiles();
     }
 
     function addProfile(event) {
@@ -59,6 +89,7 @@
         profiles = {'default': []};
 
     populateProfiles();
+    populateChecklists();
 
     watchClicks();
 
