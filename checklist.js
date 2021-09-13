@@ -15,9 +15,9 @@
         let checkboxes = document.querySelectorAll('input[type=checkbox]');
         for(let i of checkboxes) {
             if(checklist.includes(i.getAttribute('id')))
-                i.setAttribute('checked', 'checked');
+                i.checked = true;
             else
-                i.removeAttribute('checked');
+                i.checked = false;
         }
     }
 
