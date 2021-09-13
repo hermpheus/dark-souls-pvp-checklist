@@ -72,7 +72,9 @@
         document.getElementById('profileAddText')
             .setAttribute('style', 'visibility: visible');
         document.getElementById('profileAdd')
-            .removeEventListener('click', addProfile)
+            .removeEventListener('click', addProfile);
+        document.getElementById('profileAdd')
+            .innerHTML = 'Save Profile';
         document.getElementById('profileAdd')
             .addEventListener('click', saveProfile);
     }
@@ -92,6 +94,8 @@
             .removeEventListener('click', saveProfile);
         document.getElementById('profileAdd')
             .addEventListener('click', addProfile);
+        document.getElementById('profileAdd')
+            .innerHTML = 'Add Profile';
     }
 
     let profiles = getProfiles();
