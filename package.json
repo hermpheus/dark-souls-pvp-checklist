@@ -1,0 +1,23 @@
+{
+  "name": "dark-souls-pvp-checklist",
+  "version": "0.1.0",
+  "description": "A checklist for setting up a new character for PvP in Dark Souls",
+  "main": "index.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hermpheus/dark-souls-pvp-checklist.git"
+  },
+  "keywords": [
+    "dark",
+    "souls",
+    "checklist",
+    "pvp",
+    "games"
+  ],
+  "author": "Herm Martini",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/hermpheus/dark-souls-pvp-checklist/issues"
+  },
+  "homepage": "https://github.com/hermpheus/dark-souls-pvp-checklist#readme"
+}
