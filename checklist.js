@@ -27,6 +27,13 @@
         }
     }
 
+    function removeProfile() {
+        let currentProfile = document.getElementById('profiles').value;
+        delete profiles[currentProfile];
+        setProfiles();
+        populateProfiles();
+    }
+
     function getProfiles() {
         return JSON.parse(window.localStorage.getItem('profiles'))
     }
@@ -37,7 +44,10 @@
     }
 
     function watchClicks() {
-        profileAdd.addEventListener('click', addProfile);
+        document.getElementById('profileAdd')
+            .addEventListener('click', addProfile);
+        document.getElementById('profileRemove')
+            .addEventListener('click', removeProfile);
         let checkboxes = document.querySelectorAll('input[type=checkbox]');
         for(let i of checkboxes) {
             i.addEventListener('change', saveCheckbox);
@@ -73,6 +83,7 @@
         setProfiles();
         populateProfiles();
         document.getElementById('profiles').value = newProfileName;
+        populateChecklists();
         document.getElementById('profileAddText')
             .setAttribute('style', 'visibility: hidden');
         document.getElementById('profileAddText')
