@@ -1,0 +1,16 @@
+:root {
+    --dark: #010101;
+    --light: #f1f1f1;
+}
+
+body, html {
+    color: var(--dark);
+    background: var(--light);
+}
+
+@media(prefers-color-scheme: dark) {
+    body {
+        color: var(--light);
+        background: var(--dark);
+    }
+}
