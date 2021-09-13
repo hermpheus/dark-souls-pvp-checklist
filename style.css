@@ -16,6 +16,10 @@ main {
     margin: auto;
 }
 
+label {
+    cursor: pointer;
+}
+
 @media(prefers-color-scheme: dark) {
     body {
         color: var(--light);
