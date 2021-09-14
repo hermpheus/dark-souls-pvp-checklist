@@ -48,12 +48,14 @@
             .addEventListener('click', addProfile);
         document.getElementById('profileRemove')
             .addEventListener('click', removeProfile);
+        document.getElementById('profiles')
+            .addEventListener('change', populateChecklists);
+
         let checkboxes = document.querySelectorAll('input[type=checkbox]');
+
         for(let i of checkboxes) {
             i.addEventListener('change', saveCheckbox);
         }
-        document.getElementById('profiles')
-            .addEventListener('change', populateChecklists);
     }
 
     function saveCheckbox() {
