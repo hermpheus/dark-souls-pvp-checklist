@@ -35,7 +35,7 @@
     }
 
     function getProfiles() {
-        return JSON.parse(window.localStorage.getItem('profiles'))
+        return JSON.parse(window.localStorage.getItem('profiles'));
     }
 
     function setProfiles() {
