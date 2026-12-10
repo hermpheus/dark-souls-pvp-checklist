@@ -4,4 +4,4 @@ A checklist for setting up new Dark Souls PvP characters, potentially useful to 
 
 View the checklist [here](https://darksoulspvpchecklist.hermpheus.com).
 
-Written quickly in 2011 as a sample for a job interview.
+Written quickly in 2021 as a sample for a job interview.
